@@ -5,6 +5,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -472,7 +473,7 @@ exit 0
                         height: Theme.iconSize * 1.5
                         radius: Theme.iconSize * 0.75
                         color: refreshArea.containsMouse ? Theme.surfaceContainerHighest : Theme.surfaceContainerHigh
-                        DankIcon { anchors.centerIn: parent; name: root.iconRefresh; size: Theme.iconSize * 0.8; color: refreshArea.containsMouse ? Theme.primary : Theme.surfaceText }
+                        DIcon { anchors.centerIn: parent; name: root.iconRefresh; size: Theme.iconSize * 0.8; color: refreshArea.containsMouse ? Theme.primary : Theme.surfaceText }
                         MouseArea { id: refreshArea; anchors.fill: parent; hoverEnabled: true; cursorShape: Qt.PointingHandCursor; onClicked: { root.isManualRefresh = true; root.refreshHeatmap() } }
                     }
 
@@ -481,7 +482,7 @@ exit 0
                         height: Theme.iconSize * 1.5
                         radius: Theme.iconSize * 0.75
                         color: openArea.containsMouse ? Theme.surfaceContainerHighest : Theme.surfaceContainerHigh
-                        DankIcon { anchors.centerIn: parent; name: root.iconOpen; size: Theme.iconSize * 0.8; color: openArea.containsMouse ? Theme.primary : Theme.surfaceText }
+                        DIcon { anchors.centerIn: parent; name: root.iconOpen; size: Theme.iconSize * 0.8; color: openArea.containsMouse ? Theme.primary : Theme.surfaceText }
                         MouseArea { id: openArea; anchors.fill: parent; hoverEnabled: true; cursorShape: Qt.PointingHandCursor; onClicked: { if (root.codeforcesHandle) openProfileProcess.running = true } }
                     }
                 }
@@ -497,7 +498,7 @@ exit 0
                     Column {
                         anchors.centerIn: parent
                         spacing: Theme.spacingS
-                        DankIcon { name: root.iconError; color: Theme.error; size: Theme.iconSize * 1.5; anchors.horizontalCenter: parent.horizontalCenter }
+                        DIcon { name: root.iconError; color: Theme.error; size: Theme.iconSize * 1.5; anchors.horizontalCenter: parent.horizontalCenter }
                         StyledText { text: "Failed to load submissions"; color: Theme.error; font.pixelSize: Theme.fontSizeSmall; anchors.horizontalCenter: parent.horizontalCenter }
                     }
                 }

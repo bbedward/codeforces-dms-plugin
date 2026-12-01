@@ -4,6 +4,7 @@ import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
 import qs.Services
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -74,7 +75,7 @@ PluginSettings {
                 Row {
                     spacing: Theme.spacingS
 
-                    DankIcon {
+                    DIcon {
                         name: "person"
                         size: Theme.iconSize
                         color: Theme.primary
@@ -90,7 +91,7 @@ PluginSettings {
                     }
                 }
 
-                DankTextField {
+                DTextField {
                     id: handleField
                     width: parent.width - Theme.spacingL * 2
                     placeholderText: "tourist"
@@ -120,7 +121,7 @@ PluginSettings {
                 Row {
                     spacing: Theme.spacingS
 
-                    DankIcon {
+                    DIcon {
                         name: "schedule"
                         size: Theme.iconSize
                         color: Theme.primary
@@ -136,7 +137,7 @@ PluginSettings {
                     }
                 }
 
-                DankTextField {
+                DTextField {
                     id: intervalField
                     width: parent.width - Theme.spacingL * 2
                     placeholderText: "300"
@@ -153,7 +154,7 @@ PluginSettings {
             }
         }
 
-        DankButton {
+        DButton {
             width: parent.width
             text: "Save Settings"
             iconName: "check"

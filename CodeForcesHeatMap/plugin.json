@@ -3,6 +3,7 @@
   "name": "Codeforces Heatmap",
   "description": "Display daily Codeforces problem solving activity with a color-coded heatmap",
   "version": "1.0.0",
+  "requires_dms": ">=2.0.0",
   "author": "EchoSingh",
   "icon": "code",
   "capabilities": [
